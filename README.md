@@ -1,7 +1,16 @@
-# Session-tilt xStocks bot
+# stocks-race-24h
 
-Trades NVDAX, QQQX, SPYX and TSLAX against USDC, one-minute bars, long only,
-starting from $1,000 of paper money.
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/GhyExalt/stocks-race-24h/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/GhyExalt/stocks-race-24h/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+Session-tilt xStocks bot: trades NVDAX, QQQX, SPYX and TSLAX against USDC, one-minute bars, long only, starting from $1,000 of paper money. Entered in the [make.fun bounty](https://make.fun/bounty/stocks-race-24h-20261202-0400) "Race a tokenized stock trading bot live for 24 hours".
+
+## Run it
+
+```sh
+python3 -P -s main.py
+```
 
 ## Strategy
 
@@ -44,3 +53,7 @@ a pure function of the bars seen so far, so two runs answer identically.
 The edge rests on one 24-hour window: a race day whose US session falls
 instead of rising loses money, capped by the trailing stop. The dev window
 never decides the ranking; only the race window does.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
